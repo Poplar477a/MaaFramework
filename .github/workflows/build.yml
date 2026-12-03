@@ -162,6 +162,91 @@ jobs:
                   name: MAA-win-${{ matrix.arch }}
                   path: 'install'
 
+    # Builds the optional OpenVINO inference extension so it ships as an official release
+    # component instead of a side-built local package. The extension target is EXCLUDE_FROM_ALL
+    # and only defined when find_package(OpenVINO) succeeds, so this job supplies the SDK.
+    # Windows x86_64 only: Intel publishes no win_arm64 OpenVINO package.
+    openvino-extension:
+        needs: meta
+        runs-on: windows-2025-vs2026
+        env:
+            OPENVINO_VERSION: '2026.1.0'
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  submodules: true
+
+            - name: Setup Windows 10 SDK
+              uses: GuillaumeFalourd/setup-windows10-sdk-action@v2.5
+              with:
+                  sdk-version: 26100
+
+            - name: Cache MaaDeps
+              id: cache-maadeps
+              uses: actions/cache@v6
+              with:
+                  path: |
+                      ./source/MaaUtils/MaaDeps
+                  key: maadeps-${{ runner.os }}-x86_64-${{ hashFiles('./tools/maadeps-download.py') }}
+
+            - name: Bootstrap MaaDeps
+              if: steps.cache-maadeps.outputs.cache-hit != 'true'
+              env:
+                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              run: |
+                  python3 tools/maadeps-download.py x64-windows
+
+            - name: Setup Python
+              uses: actions/setup-python@v7
+              with:
+                  python-version: '3.12'
+
+            # --no-deps: only the C++ runtime headers/import libs are needed, no numpy.
+            - name: Install OpenVINO SDK
+              run: |
+                  python -m pip install --no-deps openvino==${{ env.OPENVINO_VERSION }}
+
+            - name: Build MaaOpenVino
+              shell: bash
+              run: |
+                  ov_root=$(python -c 'import openvino, os; print(os.path.dirname(openvino.__file__))' | tr '\\' '/')
+                  echo "OpenVINO package root: $ov_root"
+                  test -f "$ov_root/cmake/OpenVINOConfig.cmake"
+                  echo "OpenVINO_DIR=$ov_root/cmake" >> "$GITHUB_ENV"
+
+                  cmake --preset "MSVC 2022" \
+                      -DCMAKE_SYSTEM_VERSION="10.0.26100.0" \
+                      -DMAADEPS_TRIPLET="maa-x64-windows" \
+                      -DMAA_HASH_VERSION='${{ needs.meta.outputs.tag }}' \
+                      -DWITH_NODEJS_BINDING=OFF \
+                      -DWITH_QUICKJS_BINDING=OFF \
+                      -DOpenVINO_DIR="$ov_root/cmake"
+
+                  cmake --build build --config ${{ needs.meta.outputs.build-config }} --target MaaOpenVino -j 4
+
+            - name: Install extension
+              shell: bash
+              run: |
+                  cmake --install build --prefix install-openvino --config ${{ needs.meta.outputs.build-config }} --component OpenVINOExtension
+                  ls -R install-openvino
+                  test -f install-openvino/bin/extensions/openvino/MaaOpenVino.dll
+                  test -f install-openvino/bin/extensions/openvino/manifest.json
+
+            - name: Verify extension version stamp
+              shell: bash
+              run: |
+                  dll=install-openvino/bin/extensions/openvino/MaaOpenVino.dll
+                  size=$(stat -c%s "$dll")
+                  echo "MaaOpenVino.dll size=$size"
+                  strings -el "$dll" | grep -F '${{ needs.meta.outputs.tag }}' | head -3
+                  strings "$dll" | grep -F '${{ needs.meta.outputs.tag }}' | head -3
+
+            - uses: actions/upload-artifact@v7
+              if: always()
+              with:
+                  name: MAA-OpenVino-win-x86_64
+                  path: 'install-openvino'
+
     ubuntu:
         needs: meta
         runs-on: ubuntu-latest

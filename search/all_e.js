@@ -1,10 +1,26 @@
 var searchData=
 [
-  ['text_0',['text',['../structRecordInputText.html#a533ead316ccaaff0db4424913cfd8a11',1,'RecordInputText']]],
-  ['timeout_1',['timeout',['../structRecordShell.html#afbf65a924a7025a24b26be64da6cb962',1,'RecordShell']]],
-  ['timestamp_2',['timestamp',['../structRecordLine.html#a8608cc2bfab02d03124f4606f1715d3a',1,'RecordLine']]],
-  ['touch_5fdown_3',['touch_down',['../structMaaCustomControllerCallbacks.html#a9cab96282d0a73e1354a4fa48c3712f3',1,'MaaCustomControllerCallbacks::touch_down'],['../classControlUnitAPI.html#a9ce21c91ca2fbff7369d8a6403cb28df',1,'ControlUnitAPI::touch_down()'],['../RecordTypes_8h.html#ad7dc06ed9ae2cf0a910eed652dca9a44a36acdbf9714963b10ba93cfc39791787',1,'touch_down:&#160;RecordTypes.h']]],
-  ['touch_5fmove_4',['touch_move',['../structMaaCustomControllerCallbacks.html#ad7eb80327cea4f03830d13480ce03eb7',1,'MaaCustomControllerCallbacks::touch_move'],['../classControlUnitAPI.html#a987d84182ad2ff7fcba062ec5d7c4b01',1,'ControlUnitAPI::touch_move()'],['../RecordTypes_8h.html#ad7dc06ed9ae2cf0a910eed652dca9a44abe01435119c324ee3224c7d266d80cce',1,'touch_move:&#160;RecordTypes.h']]],
-  ['touch_5fup_5',['touch_up',['../structMaaCustomControllerCallbacks.html#a17ac7005c5d69ace1aec0762b7909064',1,'MaaCustomControllerCallbacks::touch_up'],['../classControlUnitAPI.html#a6ac99054d055c4300f1ff6f908113030',1,'ControlUnitAPI::touch_up()'],['../RecordTypes_8h.html#ad7dc06ed9ae2cf0a910eed652dca9a44a703aaa492c24c09fc36119dbf99d3cfd',1,'touch_up:&#160;RecordTypes.h']]],
-  ['type_6',['type',['../structRecordLine.html#ae956d183dbaff9594e92a4c9b132d403',1,'RecordLine']]]
+  ['rank_0',['rank',['../structMaaBackendTensorView.html#a33a8606439761e845ad087daa6d045bd',1,'MaaBackendTensorView::rank'],['../structMaaBackendOutputBuffer.html#a2e98aeb1d6d613a6e3d072e48783808f',1,'MaaBackendOutputBuffer::rank']]],
+  ['recordapp_1',['RecordApp',['../structRecordApp.html',1,'']]],
+  ['recordclick_2',['RecordClick',['../structRecordClick.html',1,'']]],
+  ['recordconnect_3',['RecordConnect',['../structRecordConnect.html',1,'']]],
+  ['recordcontrolunitapi_2eh_4',['RecordControlUnitAPI.h',['../RecordControlUnitAPI_8h.html',1,'']]],
+  ['recordinputtext_5',['RecordInputText',['../structRecordInputText.html',1,'']]],
+  ['recordkey_6',['RecordKey',['../structRecordKey.html',1,'']]],
+  ['recordline_7',['RecordLine',['../structRecordLine.html',1,'']]],
+  ['recordmultiswipe_8',['RecordMultiSwipe',['../structRecordMultiSwipe.html',1,'']]],
+  ['recordrelativemove_9',['RecordRelativeMove',['../structRecordRelativeMove.html',1,'']]],
+  ['recordscreencap_10',['RecordScreencap',['../structRecordScreencap.html',1,'']]],
+  ['recordscroll_11',['RecordScroll',['../structRecordScroll.html',1,'']]],
+  ['recordshell_12',['RecordShell',['../structRecordShell.html',1,'']]],
+  ['recordswipe_13',['RecordSwipe',['../structRecordSwipe.html',1,'']]],
+  ['recordtouch_14',['RecordTouch',['../structRecordTouch.html',1,'']]],
+  ['recordtype_15',['RecordType',['../RecordTypes_8h.html#ad7dc06ed9ae2cf0a910eed652dca9a44',1,'RecordTypes.h']]],
+  ['recordtypes_2eh_16',['RecordTypes.h',['../RecordTypes_8h.html',1,'']]],
+  ['reference_17',['MaaFramework API Reference',['../index.html',1,'']]],
+  ['relative_5fmove_18',['relative_move',['../structMaaCustomControllerCallbacks.html#a9b3b3cc2dc653c40c3f9090f83142485',1,'MaaCustomControllerCallbacks::relative_move'],['../classRelativeMovableUnit.html#aa0dc25bd17997c2c76feb3e196315320',1,'RelativeMovableUnit::relative_move()'],['../RecordTypes_8h.html#ad7dc06ed9ae2cf0a910eed652dca9a44aa86ccf87f4a3eb6b6874a5304ba20438',1,'relative_move:&#160;RecordTypes.h']]],
+  ['relativemovableunit_19',['RelativeMovableUnit',['../classRelativeMovableUnit.html',1,'']]],
+  ['replaycontrolunitapi_2eh_20',['ReplayControlUnitAPI.h',['../ReplayControlUnitAPI_8h.html',1,'']]],
+  ['request_5fuuid_21',['request_uuid',['../structMaaCustomControllerCallbacks.html#af0a00cdd379be8608bf360acfdfde4ea',1,'MaaCustomControllerCallbacks::request_uuid'],['../classControlUnitAPI.html#a3bd5a15929e42ef25d990256ed1a97d4',1,'ControlUnitAPI::request_uuid()']]],
+  ['reserved_22',['reserved',['../structMaaBackendDeviceInfo.html#aea8994f39bdebd562584be782d59c07d',1,'MaaBackendDeviceInfo']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['height_0',['height',['../structRecordConnect.html#a2d9e4654da135fe7dc6ba426ba295e90',1,'RecordConnect::height'],['../structMaaRect.html#adfa84de77550a2afc6c92349f20e12cc',1,'MaaRect::height']]]
+  ['element_5fcount_0',['element_count',['../structMaaBackendTensorView.html#a40a6f1d02e2a7eb520c364b62fd37638',1,'MaaBackendTensorView::element_count'],['../structMaaBackendOutputBuffer.html#a5000fd61e9128f14ccfec87fe390c274',1,'MaaBackendOutputBuffer::element_count']]]
 ];

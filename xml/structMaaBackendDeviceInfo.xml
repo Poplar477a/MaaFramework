@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="structMaaBackendDeviceInfo" kind="struct" language="C++" prot="public">
+    <compoundname>MaaBackendDeviceInfo</compoundname>
+    <includes refid="MaaBackendApi_8h" local="no">MaaBackendApi.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structMaaBackendDeviceInfo_1a034638e2a531c41ba185880316db14e5" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char MaaBackendDeviceInfo::name[MAA_BACKEND_DEVICE_NAME_CAP]</definition>
+        <argsstring>[MAA_BACKEND_DEVICE_NAME_CAP]</argsstring>
+        <name>name</name>
+        <qualifiedname>MaaBackendDeviceInfo::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="79" column="14" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendDeviceInfo_1a24fb1ea71d69229a159029f906300e93" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t MaaBackendDeviceInfo::driver_version</definition>
+        <argsstring></argsstring>
+        <name>driver_version</name>
+        <qualifiedname>MaaBackendDeviceInfo::driver_version</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="80" column="18" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendDeviceInfo_1a64592104402c9432eca174fe49a82eb6" prot="public" static="no" mutable="no">
+        <type>int32_t</type>
+        <definition>int32_t MaaBackendDeviceInfo::available</definition>
+        <argsstring></argsstring>
+        <name>available</name>
+        <qualifiedname>MaaBackendDeviceInfo::available</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="81" column="17" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendDeviceInfo_1aea8994f39bdebd562584be782d59c07d" prot="public" static="no" mutable="no">
+        <type>int32_t</type>
+        <definition>int32_t MaaBackendDeviceInfo::reserved</definition>
+        <argsstring></argsstring>
+        <name>reserved</name>
+        <qualifiedname>MaaBackendDeviceInfo::reserved</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="82" column="17" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/MaaBackendApi/MaaBackendApi.h" line="77" column="5" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="78" bodyend="83"/>
+    <listofallmembers>
+      <member refid="structMaaBackendDeviceInfo_1a64592104402c9432eca174fe49a82eb6" prot="public" virt="non-virtual"><scope>MaaBackendDeviceInfo</scope><name>available</name></member>
+      <member refid="structMaaBackendDeviceInfo_1a24fb1ea71d69229a159029f906300e93" prot="public" virt="non-virtual"><scope>MaaBackendDeviceInfo</scope><name>driver_version</name></member>
+      <member refid="structMaaBackendDeviceInfo_1a034638e2a531c41ba185880316db14e5" prot="public" virt="non-virtual"><scope>MaaBackendDeviceInfo</scope><name>name</name></member>
+      <member refid="structMaaBackendDeviceInfo_1aea8994f39bdebd562584be782d59c07d" prot="public" virt="non-virtual"><scope>MaaBackendDeviceInfo</scope><name>reserved</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

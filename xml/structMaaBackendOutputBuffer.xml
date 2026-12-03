@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="structMaaBackendOutputBuffer" kind="struct" language="C++" prot="public">
+    <compoundname>MaaBackendOutputBuffer</compoundname>
+    <includes refid="MaaBackendApi_8h" local="no">MaaBackendApi.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structMaaBackendOutputBuffer_1a6336d34fa868c97c9983369474e730bd" prot="public" static="no" mutable="no">
+        <type>float *</type>
+        <definition>float* MaaBackendOutputBuffer::data</definition>
+        <argsstring></argsstring>
+        <name>data</name>
+        <qualifiedname>MaaBackendOutputBuffer::data</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="70" column="15" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendOutputBuffer_1a5000fd61e9128f14ccfec87fe390c274" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t MaaBackendOutputBuffer::element_count</definition>
+        <argsstring></argsstring>
+        <name>element_count</name>
+        <qualifiedname>MaaBackendOutputBuffer::element_count</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="71" column="16" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendOutputBuffer_1ae30d616236936f8292df8c397fc77abe" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t MaaBackendOutputBuffer::capacity</definition>
+        <argsstring></argsstring>
+        <name>capacity</name>
+        <qualifiedname>MaaBackendOutputBuffer::capacity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="72" column="16" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendOutputBuffer_1a785d0e0c0c777db715a276a34bafc95c" prot="public" static="no" mutable="no">
+        <type>int64_t</type>
+        <definition>int64_t MaaBackendOutputBuffer::shape[MAA_BACKEND_MAX_OUTPUT_RANK]</definition>
+        <argsstring>[MAA_BACKEND_MAX_OUTPUT_RANK]</argsstring>
+        <name>shape</name>
+        <qualifiedname>MaaBackendOutputBuffer::shape</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="73" column="17" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendOutputBuffer_1a2e98aeb1d6d613a6e3d072e48783808f" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t MaaBackendOutputBuffer::rank</definition>
+        <argsstring></argsstring>
+        <name>rank</name>
+        <qualifiedname>MaaBackendOutputBuffer::rank</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="74" column="16" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/MaaBackendApi/MaaBackendApi.h" line="68" column="5" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="69" bodyend="75"/>
+    <listofallmembers>
+      <member refid="structMaaBackendOutputBuffer_1ae30d616236936f8292df8c397fc77abe" prot="public" virt="non-virtual"><scope>MaaBackendOutputBuffer</scope><name>capacity</name></member>
+      <member refid="structMaaBackendOutputBuffer_1a6336d34fa868c97c9983369474e730bd" prot="public" virt="non-virtual"><scope>MaaBackendOutputBuffer</scope><name>data</name></member>
+      <member refid="structMaaBackendOutputBuffer_1a5000fd61e9128f14ccfec87fe390c274" prot="public" virt="non-virtual"><scope>MaaBackendOutputBuffer</scope><name>element_count</name></member>
+      <member refid="structMaaBackendOutputBuffer_1a2e98aeb1d6d613a6e3d072e48783808f" prot="public" virt="non-virtual"><scope>MaaBackendOutputBuffer</scope><name>rank</name></member>
+      <member refid="structMaaBackendOutputBuffer_1a785d0e0c0c777db715a276a34bafc95c" prot="public" virt="non-virtual"><scope>MaaBackendOutputBuffer</scope><name>shape</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

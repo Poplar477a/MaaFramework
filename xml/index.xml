@@ -50,6 +50,29 @@
   <compound refid="classLinuxControlUnitAPI" kind="class"><name>LinuxControlUnitAPI</name>
     <member refid="classLinuxControlUnitAPI_1a4f49411b32a419853bbdaf0a4cfa95bd" kind="function"><name>~LinuxControlUnitAPI</name></member>
   </compound>
+  <compound refid="structMaaBackendDeviceInfo" kind="struct"><name>MaaBackendDeviceInfo</name>
+    <member refid="structMaaBackendDeviceInfo_1a034638e2a531c41ba185880316db14e5" kind="variable"><name>name</name></member>
+    <member refid="structMaaBackendDeviceInfo_1a24fb1ea71d69229a159029f906300e93" kind="variable"><name>driver_version</name></member>
+    <member refid="structMaaBackendDeviceInfo_1a64592104402c9432eca174fe49a82eb6" kind="variable"><name>available</name></member>
+    <member refid="structMaaBackendDeviceInfo_1aea8994f39bdebd562584be782d59c07d" kind="variable"><name>reserved</name></member>
+  </compound>
+  <compound refid="structMaaBackendDeviceList" kind="struct"><name>MaaBackendDeviceList</name>
+    <member refid="structMaaBackendDeviceList_1ae6c92df99020bbfe6813c7c07f470058" kind="variable"><name>device_ids</name></member>
+    <member refid="structMaaBackendDeviceList_1a8b30de83ff20ac45b48a5f4dc149ba0b" kind="variable"><name>count</name></member>
+  </compound>
+  <compound refid="structMaaBackendOutputBuffer" kind="struct"><name>MaaBackendOutputBuffer</name>
+    <member refid="structMaaBackendOutputBuffer_1a6336d34fa868c97c9983369474e730bd" kind="variable"><name>data</name></member>
+    <member refid="structMaaBackendOutputBuffer_1a5000fd61e9128f14ccfec87fe390c274" kind="variable"><name>element_count</name></member>
+    <member refid="structMaaBackendOutputBuffer_1ae30d616236936f8292df8c397fc77abe" kind="variable"><name>capacity</name></member>
+    <member refid="structMaaBackendOutputBuffer_1a785d0e0c0c777db715a276a34bafc95c" kind="variable"><name>shape</name></member>
+    <member refid="structMaaBackendOutputBuffer_1a2e98aeb1d6d613a6e3d072e48783808f" kind="variable"><name>rank</name></member>
+  </compound>
+  <compound refid="structMaaBackendTensorView" kind="struct"><name>MaaBackendTensorView</name>
+    <member refid="structMaaBackendTensorView_1a40518b4463645aeb72a53789014e4e60" kind="variable"><name>data</name></member>
+    <member refid="structMaaBackendTensorView_1a40a6f1d02e2a7eb520c364b62fd37638" kind="variable"><name>element_count</name></member>
+    <member refid="structMaaBackendTensorView_1a269b0b0e0768ded6af18ad1602dfbcf7" kind="variable"><name>shape</name></member>
+    <member refid="structMaaBackendTensorView_1a33a8606439761e845ad087daa6d045bd" kind="variable"><name>rank</name></member>
+  </compound>
   <compound refid="structMaaCustomControllerCallbacks" kind="struct"><name>MaaCustomControllerCallbacks</name>
     <member refid="structMaaCustomControllerCallbacks_1a74d6aa4b9e6fc074f4d97d6ebe3be6ad" kind="variable"><name>connect</name></member>
     <member refid="structMaaCustomControllerCallbacks_1a5294cb3629297bc3449019222b445a79" kind="variable"><name>connected</name></member>
@@ -210,6 +233,57 @@
     <member refid="MaaAgentServerAPI_8h_1ad807d652979672cef09037e3f558dd25" kind="function"><name>MaaAgentServerDetach</name></member>
   </compound>
   <compound refid="MaaAgentServerDef_8h" kind="file"><name>MaaAgentServerDef.h</name>
+  </compound>
+  <compound refid="MaaBackendApi_8h" kind="file"><name>MaaBackendApi.h</name>
+    <member refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kind="define"><name>MAA_BACKEND_API</name></member>
+    <member refid="MaaBackendApi_8h_1a6dece0e5d9e9e5d2747aeaddc3d02fde" kind="define"><name>MAA_BACKEND_ABI_VERSION</name></member>
+    <member refid="MaaBackendApi_8h_1ab941ca758f1e7aef50e05042a98f5f0b" kind="define"><name>MAA_BACKEND_DEVICE_NAME_CAP</name></member>
+    <member refid="MaaBackendApi_8h_1ad9df4fc05fa501f40a86047dc4ee95a9" kind="define"><name>MAA_BACKEND_DEVICE_ID_CAP</name></member>
+    <member refid="MaaBackendApi_8h_1a337b3e598991c6b1545702da993a20e0" kind="define"><name>MAA_BACKEND_MAX_DEVICES</name></member>
+    <member refid="MaaBackendApi_8h_1a96d4d41f3584f31225a268989a789a9f" kind="define"><name>MAA_BACKEND_MAX_OUTPUT_RANK</name></member>
+    <member refid="MaaBackendApi_8h_1a771dc273f8446d0bab5118a50a3bdfc5" kind="define"><name>MAA_BACKEND_CAP_ONNX</name></member>
+    <member refid="MaaBackendApi_8h_1a59f7a7ad8084dd3197addda821cf0796" kind="define"><name>MAA_BACKEND_CAP_OCR_DET</name></member>
+    <member refid="MaaBackendApi_8h_1ad4e56cfb56825b3922194e9aeb87bf8c" kind="define"><name>MAA_BACKEND_CAP_OCR_REC</name></member>
+    <member refid="MaaBackendApi_8h_1a09ca891884c815d09d4d649901ba5bea" kind="define"><name>MAA_BACKEND_CAP_DYNAMIC_BATCH</name></member>
+    <member refid="MaaBackendApi_8h_1a5c286ce2f14776e131b645f3314ae023" kind="define"><name>MAA_BACKEND_CAP_DEVICE_INFO</name></member>
+    <member refid="MaaBackendApi_8h_1a0041e14762359eac9309b3a54fca1457" kind="define"><name>MAA_BACKEND_CAP_EXCLUSIVE_LOCK</name></member>
+    <member refid="MaaBackendApi_8h_1a69d51746ab61cea98678a51a08761683" kind="define"><name>MAA_BACKEND_CAP_MODEL_INTROSPECTION</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kind="enum"><name>MaaBackendStatus</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86ac6372d98129aa11411015758b1cedc7e" kind="enumvalue"><name>MAA_BACKEND_OK</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86ac6c1dbcb6326373c4c063f678257bd4f" kind="enumvalue"><name>MAA_BACKEND_ERR_INVALID_ARG</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a75a486fc1ca8d46b922350950c9f304a" kind="enumvalue"><name>MAA_BACKEND_ERR_LOCK_TIMEOUT</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a1b4469543f4da100bb11efef8e084636" kind="enumvalue"><name>MAA_BACKEND_ERR_COMPILE_FAILED</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a53dfc366c8b038501468a60e138e3d65" kind="enumvalue"><name>MAA_BACKEND_ERR_INFER_FAILED</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a72621adedbe3ffee4f1a7ca36ef74cda" kind="enumvalue"><name>MAA_BACKEND_ERR_DEVICE_DISABLED</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86aded665344163ff41ad038947191e05dc" kind="enumvalue"><name>MAA_BACKEND_ERR_NOT_SUPPORTED</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a2322f837066b564db9e22d7003b8bc76" kind="enumvalue"><name>MAA_BACKEND_ERR_INIT_FAILED</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a1f5b01bfa621e95c69ede8325608c848" kind="enumvalue"><name>MAA_BACKEND_ERR_BUFFER_TOO_SMALL</name></member>
+    <member refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86afde12279d623aad4deafc1a4e71aa181" kind="enumvalue"><name>MAA_BACKEND_ERR_PROBE_FAILED</name></member>
+    <member refid="MaaBackendApi_8h_1acd7567b795f678bb1403f6c3f4c61673" kind="typedef"><name>MaaBackendCapabilities</name></member>
+    <member refid="MaaBackendApi_8h_1ad41a28e8dabf1329ae2939ea77bc0f36" kind="typedef"><name>MaaBackendStatus</name></member>
+    <member refid="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" kind="typedef"><name>MaaBackendSessionHandle</name></member>
+    <member refid="MaaBackendApi_8h_1ad876d028a61a4ba4bf4dc12f499e5512" kind="typedef"><name>MaaBackendTensorView</name></member>
+    <member refid="MaaBackendApi_8h_1a8f5e399ec24f832eb668a59782a51a36" kind="typedef"><name>MaaBackendOutputBuffer</name></member>
+    <member refid="MaaBackendApi_8h_1adca63e0af859dc46223151c3972fdaf5" kind="typedef"><name>MaaBackendDeviceInfo</name></member>
+    <member refid="MaaBackendApi_8h_1af610cc8223970d51a7d6d993395dc5b4" kind="typedef"><name>MaaBackendDeviceList</name></member>
+    <member refid="MaaBackendApi_8h_1a38d9bb5180969e8dafc18cb885e3391e" kind="function"><name>maa_backend_abi_version</name></member>
+    <member refid="MaaBackendApi_8h_1a7e6e720258f93bdd04c77e47589d1428" kind="function"><name>maa_backend_id</name></member>
+    <member refid="MaaBackendApi_8h_1a34c5fea8d32d8d52ef7146f0d196b23a" kind="function"><name>maa_backend_capabilities</name></member>
+    <member refid="MaaBackendApi_8h_1a4827f32e41504f5f9a93371d396804ef" kind="function"><name>maa_backend_init</name></member>
+    <member refid="MaaBackendApi_8h_1a74a376b83c2358398d9c1a7bd6ba9a48" kind="function"><name>maa_backend_shutdown</name></member>
+    <member refid="MaaBackendApi_8h_1a45b2a19f51f9a843a6f6bc28b00e742f" kind="function"><name>maa_backend_devices</name></member>
+    <member refid="MaaBackendApi_8h_1af9728e2fc24b780ecc6e50ccd196d191" kind="function"><name>maa_backend_probe</name></member>
+    <member refid="MaaBackendApi_8h_1aea56e911091fff0c111cd32fc1a4d1a8" kind="function"><name>maa_backend_device_info</name></member>
+    <member refid="MaaBackendApi_8h_1ad43512de734bff991afaed842000054d" kind="function"><name>maa_backend_device_unavailable</name></member>
+    <member refid="MaaBackendApi_8h_1abd401fa51a5bc71975e8cd70f586b4f7" kind="function"><name>maa_backend_mark_device_unavailable</name></member>
+    <member refid="MaaBackendApi_8h_1a504262b5348fcd385dfc802dffb5925c" kind="function"><name>maa_backend_lock_acquire</name></member>
+    <member refid="MaaBackendApi_8h_1add217c05406b5a06bf0dcd991f2188e4" kind="function"><name>maa_backend_lock_release</name></member>
+    <member refid="MaaBackendApi_8h_1a646e9c36fd649f231edd882073ad8efb" kind="function"><name>maa_backend_session_create</name></member>
+    <member refid="MaaBackendApi_8h_1a06722a359f619e01fb0d66344655d9f0" kind="function"><name>maa_backend_session_infer</name></member>
+    <member refid="MaaBackendApi_8h_1af9bcc9bf602a6823fb8fbe06d8ab7d96" kind="function"><name>maa_backend_output_free</name></member>
+    <member refid="MaaBackendApi_8h_1ad1acab1c9076cbc730565e4c95238693" kind="function"><name>maa_backend_session_release</name></member>
+    <member refid="MaaBackendApi_8h_1a1427e4572902abfd9de7bc5cceae2a27" kind="function"><name>maa_backend_session_input_shape</name></member>
+    <member refid="MaaBackendApi_8h_1af5650ff11f227ff4ef52a06358ea8407" kind="function"><name>maa_backend_session_metadata</name></member>
   </compound>
   <compound refid="AdbControlUnitAPI_8h" kind="file"><name>AdbControlUnitAPI.h</name>
     <member refid="AdbControlUnitAPI_8h_1a4ecd37391fac4066f1e8a72000d369fd" kind="function"><name>MaaAdbControlUnitGetVersion</name></member>
@@ -616,11 +690,13 @@
     <member refid="MaaDef_8h_1a07c99fb673242274e529810067429535aada9d3c290c0a54170963a8885e1550c" kind="enumvalue"><name>MaaInferenceExecutionProvider_CUDA</name></member>
     <member refid="MaaDef_8h_1a07c99fb673242274e529810067429535a3d1cd45032b6c6bef2ecf8a5abad8b55" kind="enumvalue"><name>MaaInferenceExecutionProvider_WebGPU</name></member>
     <member refid="MaaDef_8h_1a07c99fb673242274e529810067429535acc33aacf8d622440ad183b4808953bed" kind="enumvalue"><name>MaaInferenceExecutionProvider_NCNN</name></member>
+    <member refid="MaaDef_8h_1a07c99fb673242274e529810067429535acd8f52818f0e0cf4b4287093eead56bc" kind="enumvalue"><name>MaaInferenceExecutionProvider_External</name></member>
     <member refid="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116" kind="enum"><name>MaaResOptionEnum</name></member>
     <member refid="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116afdc31dbaaa6b035f11b40cd574165f8e" kind="enumvalue"><name>MaaResOption_Invalid</name></member>
     <member refid="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116a3ff6bf91b8715ced2a6c20ac9c1b4109" kind="enumvalue"><name>MaaResOption_InferenceDevice</name></member>
     <member refid="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116ace3b2838a2190168d82cf04fd4d05cf9" kind="enumvalue"><name>MaaResOption_InferenceExecutionProvider</name></member>
     <member refid="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116a7cae90f725e8499dfbd8189896735160" kind="enumvalue"><name>MaaResOption_WeChatOCR</name></member>
+    <member refid="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116ab6ad7bcaec20cafbaf57c4f9b50be071" kind="enumvalue"><name>MaaResOption_InferenceBackend</name></member>
     <member refid="MaaDef_8h_1ac9daa36008267a26662244d2f5570003" kind="enum"><name>MaaCtrlOptionEnum</name></member>
     <member refid="MaaDef_8h_1ac9daa36008267a26662244d2f5570003a4afeb097dfa70801c8fa43d83bb5c51f" kind="enumvalue"><name>MaaCtrlOption_Invalid</name></member>
     <member refid="MaaDef_8h_1ac9daa36008267a26662244d2f5570003a83157be6a22a5e62d4929c7bcd095f75" kind="enumvalue"><name>MaaCtrlOption_ScreenshotTargetLongSide</name></member>
@@ -957,6 +1033,8 @@
   <compound refid="dir_a5fd325a74c1f9193b470b47e297ce9b" kind="dir"><name>include/MaaAgentClient</name>
   </compound>
   <compound refid="dir_6373d74a239aad5eeb934988eedbd366" kind="dir"><name>include/MaaAgentServer</name>
+  </compound>
+  <compound refid="dir_b9e56e475516acd329a4c01995613c53" kind="dir"><name>include/MaaBackendApi</name>
   </compound>
   <compound refid="dir_4b181761ecfce2f2bb55ba5b96618c4b" kind="dir"><name>include/MaaControlUnit</name>
   </compound>

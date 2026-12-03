@@ -190,13 +190,15 @@ var MaaDef_8h =
       [ "MaaInferenceExecutionProvider_CoreML", "MaaDef_8h.html#a07c99fb673242274e529810067429535ae25a91ba56fd4ace8c4f5034e87320d0", null ],
       [ "MaaInferenceExecutionProvider_CUDA", "MaaDef_8h.html#a07c99fb673242274e529810067429535aada9d3c290c0a54170963a8885e1550c", null ],
       [ "MaaInferenceExecutionProvider_WebGPU", "MaaDef_8h.html#a07c99fb673242274e529810067429535a3d1cd45032b6c6bef2ecf8a5abad8b55", null ],
-      [ "MaaInferenceExecutionProvider_NCNN", "MaaDef_8h.html#a07c99fb673242274e529810067429535acc33aacf8d622440ad183b4808953bed", null ]
+      [ "MaaInferenceExecutionProvider_NCNN", "MaaDef_8h.html#a07c99fb673242274e529810067429535acc33aacf8d622440ad183b4808953bed", null ],
+      [ "MaaInferenceExecutionProvider_External", "MaaDef_8h.html#a07c99fb673242274e529810067429535acd8f52818f0e0cf4b4287093eead56bc", null ]
     ] ],
     [ "MaaResOptionEnum", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116", [
       [ "MaaResOption_Invalid", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116afdc31dbaaa6b035f11b40cd574165f8e", null ],
       [ "MaaResOption_InferenceDevice", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116a3ff6bf91b8715ced2a6c20ac9c1b4109", null ],
       [ "MaaResOption_InferenceExecutionProvider", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116ace3b2838a2190168d82cf04fd4d05cf9", null ],
-      [ "MaaResOption_WeChatOCR", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116a7cae90f725e8499dfbd8189896735160", null ]
+      [ "MaaResOption_WeChatOCR", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116a7cae90f725e8499dfbd8189896735160", null ],
+      [ "MaaResOption_InferenceBackend", "MaaDef_8h.html#a9aa211dbcabe90cacd0c94ea6a03d116ab6ad7bcaec20cafbaf57c4f9b50be071", null ]
     ] ],
     [ "MaaCtrlOptionEnum", "MaaDef_8h.html#ac9daa36008267a26662244d2f5570003", [
       [ "MaaCtrlOption_Invalid", "MaaDef_8h.html#ac9daa36008267a26662244d2f5570003a4afeb097dfa70801c8fa43d83bb5c51f", null ],

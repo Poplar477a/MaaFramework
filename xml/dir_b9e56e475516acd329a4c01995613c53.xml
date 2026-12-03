@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="dir_b9e56e475516acd329a4c01995613c53" kind="dir">
+    <compoundname>include/MaaBackendApi</compoundname>
+    <innerfile refid="MaaBackendApi_8h">MaaBackendApi.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/MaaBackendApi/"/>
+  </compounddef>
+</doxygen>

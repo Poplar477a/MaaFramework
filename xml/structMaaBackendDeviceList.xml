@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="structMaaBackendDeviceList" kind="struct" language="C++" prot="public">
+    <compoundname>MaaBackendDeviceList</compoundname>
+    <includes refid="MaaBackendApi_8h" local="no">MaaBackendApi.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structMaaBackendDeviceList_1ae6c92df99020bbfe6813c7c07f470058" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char MaaBackendDeviceList::device_ids[MAA_BACKEND_MAX_DEVICES][MAA_BACKEND_DEVICE_ID_CAP]</definition>
+        <argsstring>[MAA_BACKEND_MAX_DEVICES][MAA_BACKEND_DEVICE_ID_CAP]</argsstring>
+        <name>device_ids</name>
+        <qualifiedname>MaaBackendDeviceList::device_ids</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="87" column="14" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMaaBackendDeviceList_1a8b30de83ff20ac45b48a5f4dc149ba0b" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t MaaBackendDeviceList::count</definition>
+        <argsstring></argsstring>
+        <name>count</name>
+        <qualifiedname>MaaBackendDeviceList::count</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="88" column="16" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/MaaBackendApi/MaaBackendApi.h" line="85" column="5" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="86" bodyend="89"/>
+    <listofallmembers>
+      <member refid="structMaaBackendDeviceList_1a8b30de83ff20ac45b48a5f4dc149ba0b" prot="public" virt="non-virtual"><scope>MaaBackendDeviceList</scope><name>count</name></member>
+      <member refid="structMaaBackendDeviceList_1ae6c92df99020bbfe6813c7c07f470058" prot="public" virt="non-virtual"><scope>MaaBackendDeviceList</scope><name>device_ids</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -14,6 +14,10 @@ var hierarchy =
       [ "WlRootsControlUnitAPI", "classWlRootsControlUnitAPI.html", null ]
     ] ],
     [ "IOSDeviceAPI", "classIOSDeviceAPI.html", null ],
+    [ "MaaBackendDeviceInfo", "structMaaBackendDeviceInfo.html", null ],
+    [ "MaaBackendDeviceList", "structMaaBackendDeviceList.html", null ],
+    [ "MaaBackendOutputBuffer", "structMaaBackendOutputBuffer.html", null ],
+    [ "MaaBackendTensorView", "structMaaBackendTensorView.html", null ],
     [ "MaaCustomControllerCallbacks", "structMaaCustomControllerCallbacks.html", null ],
     [ "MaaRect", "structMaaRect.html", null ],
     [ "RecordApp", "structRecordApp.html", null ],

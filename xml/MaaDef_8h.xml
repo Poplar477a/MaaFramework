@@ -405,7 +405,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="329" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="329" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="350" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="350" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a64dc561558d3344586b97b208ca466eb" prot="public" static="no">
         <name>MaaAdbScreencapMethod_Encode</name>
@@ -416,7 +416,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="330" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="330" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="351" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="351" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a1a291483b888ab3e944818b33aeb98c9" prot="public" static="no">
         <name>MaaAdbScreencapMethod_RawWithGzip</name>
@@ -427,7 +427,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="331" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="331" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="352" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="352" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a94e3946d5d361f2571126016d41a2676" prot="public" static="no">
         <name>MaaAdbScreencapMethod_RawByNetcat</name>
@@ -438,7 +438,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="332" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="332" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="353" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="353" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a594d59b13a02d41b6a335e0f6575fca2" prot="public" static="no">
         <name>MaaAdbScreencapMethod_MinicapDirect</name>
@@ -449,7 +449,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="333" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="333" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="354" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="354" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a81656785989eff6004704d5cc908552e" prot="public" static="no">
         <name>MaaAdbScreencapMethod_MinicapStream</name>
@@ -460,7 +460,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="334" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="334" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="355" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="355" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a55c4f433547d52de1c93c3d01d58aed7" prot="public" static="no">
         <name>MaaAdbScreencapMethod_EmulatorExtras</name>
@@ -471,7 +471,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="335" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="335" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="356" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="356" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad3df932dcfe5f836a7e98f0ebef2cf83" prot="public" static="no">
         <name>MaaAdbScreencapMethod_None</name>
@@ -482,7 +482,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="337" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="337" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="358" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="358" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a004b0d855740e5d3894fd14d9e47d080" prot="public" static="no">
         <name>MaaAdbScreencapMethod_All</name>
@@ -493,7 +493,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="338" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="338" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="359" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="359" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ab558d3ce8a6a402fb562715c452f04f5" prot="public" static="no">
         <name>MaaAdbScreencapMethod_Default</name>
@@ -505,7 +505,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="339" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="339" bodyend="341"/>
+        <location file="include/MaaFramework/MaaDef.h" line="360" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="360" bodyend="362"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a1b721a64c9bee9b40343caff66f9f64e" prot="public" static="no">
         <name>MaaAdbInputMethod_AdbShell</name>
@@ -516,7 +516,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="362" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="362" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="383" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="383" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a21229ecc6df1fd87bd9877e7f80504a2" prot="public" static="no">
         <name>MaaAdbInputMethod_MinitouchAndAdbKey</name>
@@ -527,7 +527,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="363" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="363" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="384" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="384" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1abeedfd44c6fa8caaa1b9c371b90c82eb" prot="public" static="no">
         <name>MaaAdbInputMethod_Maatouch</name>
@@ -538,7 +538,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="364" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="364" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="385" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="385" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad45ca7f8c290dfe4c4c5652e0bdfa39f" prot="public" static="no">
         <name>MaaAdbInputMethod_EmulatorExtras</name>
@@ -549,7 +549,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="365" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="365" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="386" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="386" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a5d201ca1f58e33b38be2fd7b9f977975" prot="public" static="no">
         <name>MaaAdbInputMethod_None</name>
@@ -560,7 +560,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="367" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="367" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="388" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="388" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a409e67845229acd9d8332a482f9a7cb8" prot="public" static="no">
         <name>MaaAdbInputMethod_All</name>
@@ -571,7 +571,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="368" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="368" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="389" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="389" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad89de988d2c725fd34d1596843551870" prot="public" static="no">
         <name>MaaAdbInputMethod_Default</name>
@@ -582,7 +582,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="369" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="369" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="390" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="390" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a89235cfc73c8ff0c1dd0219cd0229640" prot="public" static="no">
         <name>MaaIOSScreencapMethod_None</name>
@@ -593,7 +593,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="384" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="384" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="405" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="405" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a7520cc201b6b3f6b04b42aab944646cb" prot="public" static="no">
         <name>MaaIOSScreencapMethod_Stream</name>
@@ -604,7 +604,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="385" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="385" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="406" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="406" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a20db7c7b0f99442c887d2891e2425c8d" prot="public" static="no">
         <name>MaaIOSScreencapMethod_ScreenshotService</name>
@@ -615,7 +615,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="386" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="386" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="407" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="407" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aae117ac63bdf67b282862e9dcaec14ea" prot="public" static="no">
         <name>MaaIOSScreencapMethod_All</name>
@@ -626,7 +626,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="387" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="387" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="408" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="408" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad09bde33185e039a8dfa8c272071d827" prot="public" static="no">
         <name>MaaIOSScreencapMethod_Default</name>
@@ -637,7 +637,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="388" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="388" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="409" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="409" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a614ef2e0ce06147b8077158da914292f" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_None</name>
@@ -648,7 +648,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="430" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="430" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="451" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="451" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a8ac9b0f247ee9b853034b35969adc050" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_GDI</name>
@@ -659,7 +659,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="431" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="431" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="452" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="452" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ac28f7c7af8541a08033bd77772ebd082" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_FramePool</name>
@@ -670,7 +670,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="432" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="432" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="453" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="453" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a4d026e22eafc66cebdde713c465611c8" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_DXGI_DesktopDup</name>
@@ -681,7 +681,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="433" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="433" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="454" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="454" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a6969fc9b9c90c5bff9e560898e47e6bf" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_DXGI_DesktopDup_Window</name>
@@ -692,7 +692,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="434" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="434" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="455" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="455" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1afbfcb148e25ffa976ca826da7b6e6c8c" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_PrintWindow</name>
@@ -703,7 +703,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="435" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="435" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="456" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="456" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a28df53af4d4eb7411ec15d6e5ca4632b" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_ScreenDC</name>
@@ -714,7 +714,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="436" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="436" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="457" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="457" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a07f53725cc489fc512718fa39087e9f1" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_All</name>
@@ -725,7 +725,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="438" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="438" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="459" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="459" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aa58ab888a82d1559dd65150e87057e1f" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_Foreground</name>
@@ -736,7 +736,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="439" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="439" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="460" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="460" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a391529c4470c4c1dc19cd479de7191da" prot="public" static="no">
         <name>MaaWin32ScreencapMethod_Background</name>
@@ -747,7 +747,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="440" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="440" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="461" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="461" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a637a673d747aa47edfa545da69c936b1" prot="public" static="no">
         <name>MaaWin32InputMethod_None</name>
@@ -758,7 +758,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="494" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="494" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="515" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="515" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a28f884858b13895fa20adec0fede3aaf" prot="public" static="no">
         <name>MaaWin32InputMethod_Seize</name>
@@ -769,7 +769,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="495" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="495" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="516" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="516" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a2fee933704cac46f8223159133aeb8db" prot="public" static="no">
         <name>MaaWin32InputMethod_SendMessage</name>
@@ -780,7 +780,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="496" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="496" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="517" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="517" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a1ac97988644198c210305ec950b721d5" prot="public" static="no">
         <name>MaaWin32InputMethod_PostMessage</name>
@@ -791,7 +791,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="497" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="497" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="518" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="518" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ae6da2f5d8fa9e0087cfadc7b510490aa" prot="public" static="no">
         <name>MaaWin32InputMethod_LegacyEvent</name>
@@ -802,7 +802,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="498" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="498" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="519" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="519" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a2cb24665bfde6623c6f0ebc131784f10" prot="public" static="no">
         <name>MaaWin32InputMethod_PostThreadMessage</name>
@@ -813,7 +813,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="499" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="499" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="520" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="520" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a56de1c099cca8d34e038b77a644b949f" prot="public" static="no">
         <name>MaaWin32InputMethod_SendMessageWithCursorPos</name>
@@ -824,7 +824,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="500" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="500" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="521" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="521" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1abb8a086b671038580f7acc36248d4163" prot="public" static="no">
         <name>MaaWin32InputMethod_PostMessageWithCursorPos</name>
@@ -835,7 +835,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="501" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="501" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="522" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="522" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1afa5aca8f812f6146ef66b2a8db0da7a2" prot="public" static="no">
         <name>MaaWin32InputMethod_SendMessageWithWindowPos</name>
@@ -846,7 +846,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="502" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="502" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="523" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="523" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a923e6bae66dabe3f86e618af84905cac" prot="public" static="no">
         <name>MaaWin32InputMethod_PostMessageWithWindowPos</name>
@@ -857,7 +857,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="503" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="503" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="524" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="524" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a7f2c322a845b60645159fb2809725044" prot="public" static="no">
         <name>MaaWin32InputMethod_Interception</name>
@@ -868,7 +868,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="504" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="504" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="525" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="525" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aec5b610edef57ec3ddb25c952735a187" prot="public" static="no">
         <name>MaaWin32InputMethod_AnchoredTouch</name>
@@ -879,7 +879,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="505" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="505" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="526" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="526" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ae8d4518e6db7d5e7b17d81c2cc95a2ec" prot="public" static="no">
         <name>MaaMacOSScreencapMethod_None</name>
@@ -890,7 +890,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="518" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="518" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="539" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="539" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ae0f15a02730f2a664e62e13573ff3aad" prot="public" static="no">
         <name>MaaMacOSScreencapMethod_ScreenCaptureKit</name>
@@ -901,7 +901,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="519" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="519" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="540" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="540" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1af14dd44b20e4b0ce26c8e48c611236b4" prot="public" static="no">
         <name>MaaMacOSInputMethod_None</name>
@@ -912,7 +912,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="534" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="534" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="555" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="555" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aeeb5f700b6826581d1d3ec7b2271561d" prot="public" static="no">
         <name>MaaMacOSInputMethod_GlobalEvent</name>
@@ -923,7 +923,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="535" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="535" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="556" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="556" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a54494f426182d7a0b0d7ac5caca2620d" prot="public" static="no">
         <name>MaaMacOSInputMethod_PostToPid</name>
@@ -934,7 +934,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="536" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="536" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="557" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="557" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1af49a21cfe80eab54b93056ffc81a9471" prot="public" static="no">
         <name>MaaLinuxScreencapMethod_None</name>
@@ -945,7 +945,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="550" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="550" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="571" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="571" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a66d3f4a7bd2ee6634fd6dbab8ed450f9" prot="public" static="no">
         <name>MaaLinuxScreencapMethod_Wlr</name>
@@ -956,7 +956,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="551" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="551" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="572" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="572" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1adaf08624f6301a0596c34d9f6dbb5509" prot="public" static="no">
         <name>MaaLinuxScreencapMethod_ExtImage</name>
@@ -967,7 +967,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="552" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="552" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="573" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="573" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a9e91d4eafa39cc06c6083ebffa28e0c8" prot="public" static="no">
         <name>MaaLinuxScreencapMethod_PipeWire</name>
@@ -978,7 +978,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="553" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="553" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="574" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="574" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1acc4023bfcdaeb134ea99829fdad1924d" prot="public" static="no">
         <name>MaaLinuxInputMethod_None</name>
@@ -989,7 +989,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="568" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="568" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="589" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="589" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a6f6144e8ef482c32e9c65a93ecc53f4a" prot="public" static="no">
         <name>MaaLinuxInputMethod_Wlr</name>
@@ -1000,7 +1000,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="569" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="569" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="590" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="590" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a3e188bedbcb7fa30364a87af9d2a5ad3" prot="public" static="no">
         <name>MaaLinuxInputMethod_UInput</name>
@@ -1011,7 +1011,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="570" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="570" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="591" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="591" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aeb666e38ed98ab9d3956eacbcdf87726" prot="public" static="no">
         <name>MaaLinuxInputMethod_Libei</name>
@@ -1022,7 +1022,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="571" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="571" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="592" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="592" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a586ad29ada2c999ae75b77ad6baeedb9" prot="public" static="no">
         <name>MaaGamepadType_Xbox360</name>
@@ -1033,7 +1033,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="585" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="585" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="606" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="606" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1af8af7e509a456f76d65db79f99b14591" prot="public" static="no">
         <name>MaaGamepadType_DualShock4</name>
@@ -1044,7 +1044,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="586" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="586" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="607" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="607" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1acbc161630001bc8f54f7cf136a0493fc" prot="public" static="no">
         <name>MaaGamepadButton_A</name>
@@ -1055,7 +1055,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="634" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="634" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="655" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="655" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ab6642c8e33ef8fd4663844c7902a4b88" prot="public" static="no">
         <name>MaaGamepadButton_B</name>
@@ -1066,7 +1066,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="635" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="635" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="656" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="656" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aff435019a0fd0944954b3359ec995b73" prot="public" static="no">
         <name>MaaGamepadButton_X</name>
@@ -1077,7 +1077,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="636" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="636" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="657" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="657" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a721c98469b8587587d49e3faa7cd4e91" prot="public" static="no">
         <name>MaaGamepadButton_Y</name>
@@ -1088,7 +1088,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="637" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="637" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="658" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="658" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a829f56dfed642469c93e764ecb2a2324" prot="public" static="no">
         <name>MaaGamepadButton_LB</name>
@@ -1099,7 +1099,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="638" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="638" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="659" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="659" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad485ac5c8162c383e480dda71d5e3de2" prot="public" static="no">
         <name>MaaGamepadButton_RB</name>
@@ -1110,7 +1110,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="639" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="639" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="660" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="660" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a092eaebcba991de49d33bcd1b43157a0" prot="public" static="no">
         <name>MaaGamepadButton_LEFT_THUMB</name>
@@ -1121,7 +1121,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="640" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="640" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="661" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="661" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a96858ccbeab2d09b260f5cf8f7853e3b" prot="public" static="no">
         <name>MaaGamepadButton_RIGHT_THUMB</name>
@@ -1132,7 +1132,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="641" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="641" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="662" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="662" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a026a34d3279ae1914494b719d45da075" prot="public" static="no">
         <name>MaaGamepadButton_START</name>
@@ -1143,7 +1143,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="642" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="642" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="663" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="663" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a6ab0f942cf53ee5bef82efc619aff6d8" prot="public" static="no">
         <name>MaaGamepadButton_BACK</name>
@@ -1154,7 +1154,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="643" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="643" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="664" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="664" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1adb6bd0da85936d9b6241faad67037b50" prot="public" static="no">
         <name>MaaGamepadButton_GUIDE</name>
@@ -1165,7 +1165,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="644" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="644" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="665" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="665" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a528a2bcf79894972c5827c112bf55691" prot="public" static="no">
         <name>MaaGamepadButton_DPAD_UP</name>
@@ -1176,7 +1176,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="645" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="645" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="666" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="666" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a7b123c7d27ed4f240ba8ba46e50ce086" prot="public" static="no">
         <name>MaaGamepadButton_DPAD_DOWN</name>
@@ -1187,7 +1187,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="646" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="646" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="667" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="667" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aff4c7b27b10eba1ad519448582e57d84" prot="public" static="no">
         <name>MaaGamepadButton_DPAD_LEFT</name>
@@ -1198,7 +1198,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="647" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="647" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="668" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="668" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a6e1c8783f1d81f51c21dbe95aa21f9fa" prot="public" static="no">
         <name>MaaGamepadButton_DPAD_RIGHT</name>
@@ -1209,7 +1209,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="648" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="648" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="669" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="669" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad80f0a36dd65cb8208b9c28a1112b796" prot="public" static="no">
         <name>MaaGamepadButton_CROSS</name>
@@ -1220,7 +1220,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="651" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="651" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="672" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="672" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a34aaaf26cf91ddab88362a1f7c900154" prot="public" static="no">
         <name>MaaGamepadButton_CIRCLE</name>
@@ -1231,7 +1231,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="652" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="652" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="673" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="673" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a5aadc42136d91795ddbe892bf392a807" prot="public" static="no">
         <name>MaaGamepadButton_SQUARE</name>
@@ -1242,7 +1242,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="653" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="653" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="674" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="674" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a028f1515ebc3918b3c0abd6a85400e6d" prot="public" static="no">
         <name>MaaGamepadButton_TRIANGLE</name>
@@ -1253,7 +1253,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="654" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="654" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="675" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="675" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a280c5b45d707fc75dee7b03bcbd3f2ce" prot="public" static="no">
         <name>MaaGamepadButton_L1</name>
@@ -1264,7 +1264,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="655" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="655" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="676" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="676" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a7d05d73a2577c84ef7ff42d53c634cdf" prot="public" static="no">
         <name>MaaGamepadButton_R1</name>
@@ -1275,7 +1275,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="656" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="656" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="677" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="677" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a13ebdda97661a8af94d90c0866b5ba5a" prot="public" static="no">
         <name>MaaGamepadButton_L3</name>
@@ -1286,7 +1286,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="657" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="657" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="678" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="678" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a3ffbb685bbaaa306ad59f2ab1fbd75ec" prot="public" static="no">
         <name>MaaGamepadButton_R3</name>
@@ -1297,7 +1297,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="658" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="658" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="679" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="679" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a97d149138ef0e0aae4615c53c5547105" prot="public" static="no">
         <name>MaaGamepadButton_OPTIONS</name>
@@ -1308,7 +1308,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="659" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="659" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="680" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="680" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1aca9de8235428dece0d8a5dfec486ae73" prot="public" static="no">
         <name>MaaGamepadButton_SHARE</name>
@@ -1319,7 +1319,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="660" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="660" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="681" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="681" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a294262e494093148a4205e34c3fea63f" prot="public" static="no">
         <name>MaaGamepadButton_PS</name>
@@ -1330,7 +1330,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="663" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="663" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="684" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="684" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a7aaba2e0a11aee00e7b56b0c51bb239a" prot="public" static="no">
         <name>MaaGamepadButton_TOUCHPAD</name>
@@ -1341,7 +1341,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="664" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="664" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="685" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="685" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a3713b287136eabe2203bcc488320e524" prot="public" static="no">
         <name>MaaGamepadTouch_LeftStick</name>
@@ -1352,7 +1352,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="689" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="689" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="710" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="710" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ad2c4f9269c40a83671a74d188f0e6002" prot="public" static="no">
         <name>MaaGamepadTouch_RightStick</name>
@@ -1363,7 +1363,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="690" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="690" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="711" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="711" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a572fba9d73a204b8a4aa05f7d478fbd2" prot="public" static="no">
         <name>MaaGamepadTouch_LeftTrigger</name>
@@ -1374,7 +1374,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="691" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="691" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="712" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="712" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ae9473fa358a86a65f4fed2bb5bc6a6e4" prot="public" static="no">
         <name>MaaGamepadTouch_RightTrigger</name>
@@ -1385,7 +1385,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="692" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="692" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="713" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="713" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a9d97a808d79e338e4a9001268e805336" prot="public" static="no">
         <name>MaaControllerFeature_None</name>
@@ -1397,7 +1397,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="701" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="701" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="722" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="722" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a717d745204302e5eabf406b008c5a957" prot="public" static="no">
         <name>MaaControllerFeature_UseMouseDownAndUpInsteadOfClick</name>
@@ -1409,7 +1409,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="706" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="706" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="727" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="727" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1ac8dc1b4410fe6a3ff2d62f5a2ee803ec" prot="public" static="no">
         <name>MaaControllerFeature_UseKeyboardDownAndUpInsteadOfClick</name>
@@ -1421,7 +1421,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="710" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="710" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="731" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="731" bodyend="-1"/>
       </memberdef>
       <memberdef kind="define" id="MaaDef_8h_1a5ca72cf3815fc88ba7ef8b762bc6ed94" prot="public" static="no">
         <name>MaaControllerFeature_NoScalingTouchPoints</name>
@@ -1433,7 +1433,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="714" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="714" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="735" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="735" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="enum">
@@ -1790,13 +1790,21 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
+        <enumvalue id="MaaDef_8h_1a07c99fb673242274e529810067429535acd8f52818f0e0cf4b4287093eead56bc" prot="public">
+          <name>MaaInferenceExecutionProvider_External</name>
+          <initializer>= 7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="154" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="155" bodyend="199"/>
+        <location file="include/MaaFramework/MaaDef.h" line="154" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="155" bodyend="208"/>
       </memberdef>
       <memberdef kind="enum" id="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116" prot="public" static="no" strong="no">
         <type></type>
@@ -1815,7 +1823,7 @@
           <briefdescription>
           </briefdescription>
           <detaileddescription>
-<para>Use the specified inference device. Please set this option before loading the model.</para>
+<para>Use the specified inference device. Please set this option before loading the model. Changing it while a model is being created does not block the call; that model is dropped and loaded again with the new device on next use.</para>
 <para>value: MaaInferenceDevice, eg: 0; val_size: sizeof(MaaInferenceDevice) default value is MaaInferenceDevice_Auto </para>
           </detaileddescription>
         </enumvalue>
@@ -1825,7 +1833,7 @@
           <briefdescription>
           </briefdescription>
           <detaileddescription>
-<para>Use the specified inference execution provider Please set this option before loading the model. Once resource loading starts (any MaaResourcePost*), switching to or from NCNN fails until <ref refid="MaaResource_8h_1a245abf490b3967003e4645f7bb2f2a32" kindref="member">MaaResourceClear()</ref>.</para>
+<para>Use the specified inference execution provider Please set this option before loading the model. Once resource loading starts (any MaaResourcePost*), switching to or from NCNN / External fails until <ref refid="MaaResource_8h_1a245abf490b3967003e4645f7bb2f2a32" kindref="member">MaaResourceClear()</ref>. A model that is still being created when the provider changes is not cached; it is loaded again on next use.</para>
 <para>value: MaaInferenceExecutionProvider, eg: 0; val_size: sizeof(MaaInferenceExecutionProvider) default value is MaaInferenceExecutionProvider_Auto </para>
           </detaileddescription>
         </enumvalue>
@@ -1838,13 +1846,23 @@
 <para>Configure the optional WeChatOCR engine (Windows x64 and Linux x64). value: UTF-8 JSON bytes; val_size excludes the optional terminating NUL. Empty JSON {} enables SDK/runtime discovery. sdk_path is optional; runtime_dir and ocr_path must be supplied together or both omitted. Explicit paths must be absolute. Configure a local Resource before any MaaResourcePost* call; remote resources do not support it. MaaResourceClear resets the configuration. Select engine=&quot;WeChatOCR&quot; in OCR nodes. Configuration options: <ulink url="https://github.com/MaaXYZ/WeChatOCR-SDK#readme">https://github.com/MaaXYZ/WeChatOCR-SDK#readme</ulink> </para>
           </detaileddescription>
         </enumvalue>
+        <enumvalue id="MaaDef_8h_1a9aa211dbcabe90cacd0c94ea6a03d116ab6ad7bcaec20cafbaf57c4f9b50be071" prot="public">
+          <name>MaaResOption_InferenceBackend</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>External inference backend id used with MaaInferenceExecutionProvider_External (loaded from <computeroutput>extensions/&lt;backend_id&gt;/</computeroutput>, e.g. &quot;openvino&quot;). Please set this option before loading the model. Once resource loading starts with External active, switching backend id fails until <ref refid="MaaResource_8h_1a245abf490b3967003e4645f7bb2f2a32" kindref="member">MaaResourceClear()</ref>.</para>
+<para>value: string, eg: &quot;openvino&quot;; val_size: string length default value is empty </para>
+          </detaileddescription>
+        </enumvalue>
         <briefdescription>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="201" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="202" bodyend="228"/>
+        <location file="include/MaaFramework/MaaDef.h" line="210" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="211" bodyend="249"/>
       </memberdef>
       <memberdef kind="enum" id="MaaDef_8h_1ac9daa36008267a26662244d2f5570003" prot="public" static="no" strong="no">
         <type></type>
@@ -1934,7 +1952,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="236" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="237" bodyend="297"/>
+        <location file="include/MaaFramework/MaaDef.h" line="257" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="258" bodyend="318"/>
       </memberdef>
       <memberdef kind="enum" id="MaaDef_8h_1a7ce6a82a2484734da58c3c422d19a9b1" prot="public" static="no" strong="no">
         <type></type>
@@ -1953,7 +1971,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="301" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="302" bodyend="304"/>
+        <location file="include/MaaFramework/MaaDef.h" line="322" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="323" bodyend="325"/>
       </memberdef>
       <memberdef kind="enum" id="MaaDef_8h_1af73b2d15b59ebd6673fda0f03e8d2bd1" prot="public" static="no" strong="no">
         <type></type>
@@ -1988,7 +2006,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="393" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="394" bodyend="398"/>
+        <location file="include/MaaFramework/MaaDef.h" line="414" column="1" bodyfile="include/MaaFramework/MaaDef.h" bodystart="415" bodyend="419"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="typedef">
@@ -2367,7 +2385,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="230" column="19" bodyfile="include/MaaFramework/MaaDef.h" bodystart="230" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="251" column="19" bodyfile="include/MaaFramework/MaaDef.h" bodystart="251" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1ade3bcba89b5092219c2af3b0faffa934" prot="public" static="no">
         <type><ref refid="MaaDef_8h_1abfd624a6cf1959968525f8088abdd772" kindref="member">MaaOption</ref></type>
@@ -2380,7 +2398,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="299" column="19" bodyfile="include/MaaFramework/MaaDef.h" bodystart="299" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="320" column="19" bodyfile="include/MaaFramework/MaaDef.h" bodystart="320" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a337e4b247a734f5c1c058689f75c1369" prot="public" static="no">
         <type>uint64_t</type>
@@ -2455,7 +2473,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="328" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="328" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="349" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="349" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1aa02386b09246fa0704ec371f80bb661f" prot="public" static="no">
         <type>uint64_t</type>
@@ -2504,7 +2522,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="361" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="361" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="382" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="382" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a73193efd9ae17f5ba22a0d67f4a94f1a" prot="public" static="no">
         <type>uint64_t</type>
@@ -2520,7 +2538,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="383" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="383" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="404" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="404" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a77dd92b19ca71371f9a043b63fbbe966" prot="public" static="no">
         <type>int32_t</type>
@@ -2533,7 +2551,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="391" column="17" bodyfile="include/MaaFramework/MaaDef.h" bodystart="391" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="412" column="17" bodyfile="include/MaaFramework/MaaDef.h" bodystart="412" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a23833339ba6406d680688350d27d37b3" prot="public" static="no">
         <type>uint64_t</type>
@@ -2614,7 +2632,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="429" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="429" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="450" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="450" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a29af4457ff72b57b157a1d58d6d28878" prot="public" static="no">
         <type>uint64_t</type>
@@ -2639,7 +2657,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="493" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="493" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="514" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="514" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1ac2226415cbf081d3ce6fde4b3a5fe205" prot="public" static="no">
         <type>uint64_t</type>
@@ -2664,7 +2682,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="517" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="517" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="538" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="538" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a428e432bbc782281526f5bd272c38e65" prot="public" static="no">
         <type>uint64_t</type>
@@ -2693,7 +2711,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="533" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="533" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="554" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="554" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a2dc4a41f22232f13e5224e40aa666b64" prot="public" static="no">
         <type>uint64_t</type>
@@ -2722,7 +2740,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="549" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="549" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="570" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="570" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1ae63ff30a987c6456b7e94af06d46d10e" prot="public" static="no">
         <type>uint64_t</type>
@@ -2755,7 +2773,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="567" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="567" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="588" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="588" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a53a0d2c454370893abfbaf100b48dc0d" prot="public" static="no">
         <type>uint64_t</type>
@@ -2784,7 +2802,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="584" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="584" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="605" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="605" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1abb0b4cd931aa02d962781dbe496df3cd" prot="public" static="no">
         <type>uint64_t</type>
@@ -2963,7 +2981,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="632" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="632" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="653" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="653" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a4970adab630ddcf1e06f84acb415d270" prot="public" static="no">
         <type>uint64_t</type>
@@ -3031,7 +3049,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="688" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="688" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="709" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="709" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a350d60e24f82240806bc6569f4da65f8" prot="public" static="no">
         <type>uint64_t</type>
@@ -3045,7 +3063,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="698" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="698" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="719" column="18" bodyfile="include/MaaFramework/MaaDef.h" bodystart="719" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a90ae9b4896224481bd0967903dafdfa1" prot="public" static="no">
         <type>struct MaaRect</type>
@@ -3058,7 +3076,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="722" column="9"/>
+        <location file="include/MaaFramework/MaaDef.h" line="743" column="9"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a83fe073ae3fefc09c17fd9eb6b6b3e50" prot="public" static="no">
         <type>void(<ref refid="MaaPort_8h_1afaf570464c85866c04fabe324fe35c18" kindref="member">MAA_CALL</ref> *</type>
@@ -3071,7 +3089,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="729" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="729" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="750" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="750" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a6b9bcefbd6beaf7a0da83c92318a8693" prot="public" static="no">
         <type>void(<ref refid="MaaPort_8h_1afaf570464c85866c04fabe324fe35c18" kindref="member">MAA_CALL</ref> *</type>
@@ -3091,7 +3109,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="736" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="736" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="757" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="757" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a5ea5d33341ce8007c366ebd04f08ee51" prot="public" static="no">
         <type><ref refid="MaaDef_8h_1a2f7289f2a8e07f48c6261b52a120cdf6" kindref="member">MaaBool</ref>(<ref refid="MaaPort_8h_1afaf570464c85866c04fabe324fe35c18" kindref="member">MAA_CALL</ref> *</type>
@@ -3105,7 +3123,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="742" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="742" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="763" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="763" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="MaaDef_8h_1a5d8d307550fff35a2df364eeac7f5191" prot="public" static="no">
         <type><ref refid="MaaDef_8h_1a2f7289f2a8e07f48c6261b52a120cdf6" kindref="member">MaaBool</ref>(<ref refid="MaaPort_8h_1afaf570464c85866c04fabe324fe35c18" kindref="member">MAA_CALL</ref> *</type>
@@ -3118,7 +3136,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="include/MaaFramework/MaaDef.h" line="754" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="754" bodyend="-1"/>
+        <location file="include/MaaFramework/MaaDef.h" line="775" column="9" bodyfile="include/MaaFramework/MaaDef.h" bodystart="775" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <briefdescription>

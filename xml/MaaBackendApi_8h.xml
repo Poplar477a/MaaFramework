@@ -1,0 +1,819 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="MaaBackendApi_8h" kind="file" language="C++">
+    <compoundname>MaaBackendApi.h</compoundname>
+    <includes local="no">stddef.h</includes>
+    <includes local="no">stdint.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>include/MaaBackendApi/MaaBackendApi.h</label>
+        <link refid="MaaBackendApi_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structMaaBackendTensorView" prot="public">MaaBackendTensorView</innerclass>
+    <innerclass refid="structMaaBackendOutputBuffer" prot="public">MaaBackendOutputBuffer</innerclass>
+    <innerclass refid="structMaaBackendDeviceInfo" prot="public">MaaBackendDeviceInfo</innerclass>
+    <innerclass refid="structMaaBackendDeviceList" prot="public">MaaBackendDeviceList</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" prot="public" static="no">
+        <name>MAA_BACKEND_API</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="16" column="11" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a6dece0e5d9e9e5d2747aeaddc3d02fde" prot="public" static="no">
+        <name>MAA_BACKEND_ABI_VERSION</name>
+        <initializer>1u</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="25" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1ab941ca758f1e7aef50e05042a98f5f0b" prot="public" static="no">
+        <name>MAA_BACKEND_DEVICE_NAME_CAP</name>
+        <initializer>128</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="27" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1ad9df4fc05fa501f40a86047dc4ee95a9" prot="public" static="no">
+        <name>MAA_BACKEND_DEVICE_ID_CAP</name>
+        <initializer>64</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="28" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a337b3e598991c6b1545702da993a20e0" prot="public" static="no">
+        <name>MAA_BACKEND_MAX_DEVICES</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="29" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a96d4d41f3584f31225a268989a789a9f" prot="public" static="no">
+        <name>MAA_BACKEND_MAX_OUTPUT_RANK</name>
+        <initializer>8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="30" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a771dc273f8446d0bab5118a50a3bdfc5" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_ONNX</name>
+        <initializer>(1ULL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="34" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a59f7a7ad8084dd3197addda821cf0796" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_OCR_DET</name>
+        <initializer>(1ULL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="35" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1ad4e56cfb56825b3922194e9aeb87bf8c" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_OCR_REC</name>
+        <initializer>(1ULL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="36" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a09ca891884c815d09d4d649901ba5bea" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_DYNAMIC_BATCH</name>
+        <initializer>(1ULL &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="37" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a5c286ce2f14776e131b645f3314ae023" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_DEVICE_INFO</name>
+        <initializer>(1ULL &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="38" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a0041e14762359eac9309b3a54fca1457" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_EXCLUSIVE_LOCK</name>
+        <initializer>(1ULL &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="39" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="MaaBackendApi_8h_1a69d51746ab61cea98678a51a08761683" prot="public" static="no">
+        <name>MAA_BACKEND_CAP_MODEL_INTROSPECTION</name>
+        <initializer>(1ULL &lt;&lt; 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="40" column="9" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" prot="public" static="no" strong="no">
+        <type></type>
+        <name>MaaBackendStatus</name>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86ac6372d98129aa11411015758b1cedc7e" prot="public">
+          <name>MAA_BACKEND_OK</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86ac6c1dbcb6326373c4c063f678257bd4f" prot="public">
+          <name>MAA_BACKEND_ERR_INVALID_ARG</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a75a486fc1ca8d46b922350950c9f304a" prot="public">
+          <name>MAA_BACKEND_ERR_LOCK_TIMEOUT</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a1b4469543f4da100bb11efef8e084636" prot="public">
+          <name>MAA_BACKEND_ERR_COMPILE_FAILED</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a53dfc366c8b038501468a60e138e3d65" prot="public">
+          <name>MAA_BACKEND_ERR_INFER_FAILED</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a72621adedbe3ffee4f1a7ca36ef74cda" prot="public">
+          <name>MAA_BACKEND_ERR_DEVICE_DISABLED</name>
+          <initializer>= 5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86aded665344163ff41ad038947191e05dc" prot="public">
+          <name>MAA_BACKEND_ERR_NOT_SUPPORTED</name>
+          <initializer>= 6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a2322f837066b564db9e22d7003b8bc76" prot="public">
+          <name>MAA_BACKEND_ERR_INIT_FAILED</name>
+          <initializer>= 7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86a1f5b01bfa621e95c69ede8325608c848" prot="public">
+          <name>MAA_BACKEND_ERR_BUFFER_TOO_SMALL</name>
+          <initializer>= 8</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86afde12279d623aad4deafc1a4e71aa181" prot="public">
+          <name>MAA_BACKEND_ERR_PROBE_FAILED</name>
+          <initializer>= 9</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="42" column="5" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="43" bodyend="54"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1acd7567b795f678bb1403f6c3f4c61673" prot="public" static="no">
+        <type>uint64_t</type>
+        <definition>typedef uint64_t MaaBackendCapabilities</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendCapabilities</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="32" column="22" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1ad41a28e8dabf1329ae2939ea77bc0f36" prot="public" static="no">
+        <type>enum <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>typedef enum MaaBackendStatus MaaBackendStatus</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendStatus</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="54" column="22"/>
+      </memberdef>
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" prot="public" static="no">
+        <type>uint64_t</type>
+        <definition>typedef uint64_t MaaBackendSessionHandle</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendSessionHandle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="56" column="22" bodyfile="include/MaaBackendApi/MaaBackendApi.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1ad876d028a61a4ba4bf4dc12f499e5512" prot="public" static="no">
+        <type>struct MaaBackendTensorView</type>
+        <definition>typedef struct MaaBackendTensorView MaaBackendTensorView</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendTensorView</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="64" column="26"/>
+      </memberdef>
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1a8f5e399ec24f832eb668a59782a51a36" prot="public" static="no">
+        <type>struct MaaBackendOutputBuffer</type>
+        <definition>typedef struct MaaBackendOutputBuffer MaaBackendOutputBuffer</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendOutputBuffer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="75" column="28"/>
+      </memberdef>
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1adca63e0af859dc46223151c3972fdaf5" prot="public" static="no">
+        <type>struct MaaBackendDeviceInfo</type>
+        <definition>typedef struct MaaBackendDeviceInfo MaaBackendDeviceInfo</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendDeviceInfo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="83" column="26"/>
+      </memberdef>
+      <memberdef kind="typedef" id="MaaBackendApi_8h_1af610cc8223970d51a7d6d993395dc5b4" prot="public" static="no">
+        <type>struct MaaBackendDeviceList</type>
+        <definition>typedef struct MaaBackendDeviceList MaaBackendDeviceList</definition>
+        <argsstring></argsstring>
+        <name>MaaBackendDeviceList</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="89" column="26"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="MaaBackendApi_8h_1a38d9bb5180969e8dafc18cb885e3391e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> uint32_t</type>
+        <definition>MAA_BACKEND_API uint32_t maa_backend_abi_version</definition>
+        <argsstring>(void)</argsstring>
+        <name>maa_backend_abi_version</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="91" column="30" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="91" declcolumn="30"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a7e6e720258f93bdd04c77e47589d1428" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> const char *</type>
+        <definition>MAA_BACKEND_API const char * maa_backend_id</definition>
+        <argsstring>(void)</argsstring>
+        <name>maa_backend_id</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="92" column="32" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="92" declcolumn="32"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a34c5fea8d32d8d52ef7146f0d196b23a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1acd7567b795f678bb1403f6c3f4c61673" kindref="member">MaaBackendCapabilities</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendCapabilities maa_backend_capabilities</definition>
+        <argsstring>(void)</argsstring>
+        <name>maa_backend_capabilities</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="93" column="44" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="93" declcolumn="44"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a4827f32e41504f5f9a93371d396804ef" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_init</definition>
+        <argsstring>(const char *cache_root_utf8, const char *backend_config_utf8, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_init</name>
+        <param>
+          <type>const char *</type>
+          <declname>cache_root_utf8</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>backend_config_utf8</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="99" column="9" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="99" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a74a376b83c2358398d9c1a7bd6ba9a48" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> void</type>
+        <definition>MAA_BACKEND_API void maa_backend_shutdown</definition>
+        <argsstring>(void)</argsstring>
+        <name>maa_backend_shutdown</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="100" column="26" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="100" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a45b2a19f51f9a843a6f6bc28b00e742f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_devices</definition>
+        <argsstring>(MaaBackendDeviceList *out_devices, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_devices</name>
+        <param>
+          <type><ref refid="structMaaBackendDeviceList" kindref="compound">MaaBackendDeviceList</ref> *</type>
+          <declname>out_devices</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="102" column="38" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="102" declcolumn="38"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1af9728e2fc24b780ecc6e50ccd196d191" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_probe</definition>
+        <argsstring>(const char *device_id_utf8, const char *model_path_utf8, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_probe</name>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>model_path_utf8</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="104" column="9" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="104" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1aea56e911091fff0c111cd32fc1a4d1a8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_device_info</definition>
+        <argsstring>(const char *device_id_utf8, MaaBackendDeviceInfo *out_info, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_device_info</name>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <param>
+          <type><ref refid="structMaaBackendDeviceInfo" kindref="compound">MaaBackendDeviceInfo</ref> *</type>
+          <declname>out_info</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="106" column="9" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="106" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1ad43512de734bff991afaed842000054d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> int32_t</type>
+        <definition>MAA_BACKEND_API int32_t maa_backend_device_unavailable</definition>
+        <argsstring>(const char *device_id_utf8)</argsstring>
+        <name>maa_backend_device_unavailable</name>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="110" column="29" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="110" declcolumn="29"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1abd401fa51a5bc71975e8cd70f586b4f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> void</type>
+        <definition>MAA_BACKEND_API void maa_backend_mark_device_unavailable</definition>
+        <argsstring>(const char *device_id_utf8, const char *reason_utf8)</argsstring>
+        <name>maa_backend_mark_device_unavailable</name>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>reason_utf8</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="111" column="26" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="111" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a504262b5348fcd385dfc802dffb5925c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_lock_acquire</definition>
+        <argsstring>(const char *device_id_utf8, uint32_t timeout_ms, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_lock_acquire</name>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>timeout_ms</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="116" column="9" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="116" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1add217c05406b5a06bf0dcd991f2188e4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> void</type>
+        <definition>MAA_BACKEND_API void maa_backend_lock_release</definition>
+        <argsstring>(const char *device_id_utf8)</argsstring>
+        <name>maa_backend_lock_release</name>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="117" column="26" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="117" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a646e9c36fd649f231edd882073ad8efb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_session_create</definition>
+        <argsstring>(const char *model_path_utf8, const char *device_id_utf8, const char *cache_subdir_utf8, const int64_t *input_shape, size_t rank, MaaBackendSessionHandle *out_handle, char *exec_device_buf, size_t exec_device_cap, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_session_create</name>
+        <param>
+          <type>const char *</type>
+          <declname>model_path_utf8</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>device_id_utf8</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>cache_subdir_utf8</declname>
+        </param>
+        <param>
+          <type>const int64_t *</type>
+          <declname>input_shape</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>rank</declname>
+        </param>
+        <param>
+          <type><ref refid="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" kindref="member">MaaBackendSessionHandle</ref> *</type>
+          <declname>out_handle</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>exec_device_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>exec_device_cap</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="122" column="38" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="122" declcolumn="38"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a06722a359f619e01fb0d66344655d9f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_session_infer</definition>
+        <argsstring>(MaaBackendSessionHandle handle, const MaaBackendTensorView *input, MaaBackendOutputBuffer *output, int32_t caller_holds_lock, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_session_infer</name>
+        <param>
+          <type><ref refid="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" kindref="member">MaaBackendSessionHandle</ref></type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structMaaBackendTensorView" kindref="compound">MaaBackendTensorView</ref> *</type>
+          <declname>input</declname>
+        </param>
+        <param>
+          <type><ref refid="structMaaBackendOutputBuffer" kindref="compound">MaaBackendOutputBuffer</ref> *</type>
+          <declname>output</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>caller_holds_lock</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="134" column="38" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="134" declcolumn="38"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1af9bcc9bf602a6823fb8fbe06d8ab7d96" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> void</type>
+        <definition>MAA_BACKEND_API void maa_backend_output_free</definition>
+        <argsstring>(MaaBackendOutputBuffer *output)</argsstring>
+        <name>maa_backend_output_free</name>
+        <param>
+          <type><ref refid="structMaaBackendOutputBuffer" kindref="compound">MaaBackendOutputBuffer</ref> *</type>
+          <declname>output</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="142" column="26" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="142" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1ad1acab1c9076cbc730565e4c95238693" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> void</type>
+        <definition>MAA_BACKEND_API void maa_backend_session_release</definition>
+        <argsstring>(MaaBackendSessionHandle handle, int32_t abandon_if_exclusive)</argsstring>
+        <name>maa_backend_session_release</name>
+        <param>
+          <type><ref refid="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" kindref="member">MaaBackendSessionHandle</ref></type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>abandon_if_exclusive</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="143" column="26" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="143" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1a1427e4572902abfd9de7bc5cceae2a27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_session_input_shape</definition>
+        <argsstring>(MaaBackendSessionHandle handle, int64_t *out_shape, size_t *in_out_rank, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_session_input_shape</name>
+        <param>
+          <type><ref refid="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" kindref="member">MaaBackendSessionHandle</ref></type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type>int64_t *</type>
+          <declname>out_shape</declname>
+        </param>
+        <param>
+          <type>size_t *</type>
+          <declname>in_out_rank</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="148" column="38" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="148" declcolumn="38"/>
+      </memberdef>
+      <memberdef kind="function" id="MaaBackendApi_8h_1af5650ff11f227ff4ef52a06358ea8407" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="MaaBackendApi_8h_1a0b48e7e97dac7d99bbd852f8a6c35fb0" kindref="member">MAA_BACKEND_API</ref> <ref refid="MaaBackendApi_8h_1a12e07f9d02279ccbdd0bc80c6c426c86" kindref="member">MaaBackendStatus</ref></type>
+        <definition>MAA_BACKEND_API MaaBackendStatus maa_backend_session_metadata</definition>
+        <argsstring>(MaaBackendSessionHandle handle, char *out_json_utf8, size_t *in_out_size, char *err_buf, size_t err_cap)</argsstring>
+        <name>maa_backend_session_metadata</name>
+        <param>
+          <type><ref refid="MaaBackendApi_8h_1aa3b9a3ad749ce4119fd4d2670918c172" kindref="member">MaaBackendSessionHandle</ref></type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>out_json_utf8</declname>
+        </param>
+        <param>
+          <type>size_t *</type>
+          <declname>in_out_size</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>err_buf</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>err_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/MaaBackendApi/MaaBackendApi.h" line="157" column="38" declfile="include/MaaBackendApi/MaaBackendApi.h" declline="157" declcolumn="38"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="include/MaaBackendApi/MaaBackendApi.h"/>
+  </compounddef>
+</doxygen>

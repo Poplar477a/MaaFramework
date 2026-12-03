@@ -17,6 +17,9 @@
     <loc>https://maafw.com/MaaAgentServerDef_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://maafw.com/MaaBackendApi_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://maafw.com/AdbControlUnitAPI_8h_source.html</loc>
   </url>
   <url>
@@ -147,6 +150,9 @@
   </url>
   <url>
     <loc>https://maafw.com/MaaAgentServerDef_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/MaaBackendApi_8h.html</loc>
   </url>
   <url>
     <loc>https://maafw.com/AdbControlUnitAPI_8h.html</loc>
@@ -335,6 +341,30 @@
     <loc>https://maafw.com/classLinuxControlUnitAPI-members.html</loc>
   </url>
   <url>
+    <loc>https://maafw.com/structMaaBackendDeviceInfo.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendDeviceInfo-members.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendDeviceList.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendDeviceList-members.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendOutputBuffer.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendOutputBuffer-members.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendTensorView.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/structMaaBackendTensorView-members.html</loc>
+  </url>
+  <url>
     <loc>https://maafw.com/structMaaCustomControllerCallbacks.html</loc>
   </url>
   <url>
@@ -491,6 +521,9 @@
     <loc>https://maafw.com/dir_6373d74a239aad5eeb934988eedbd366.html</loc>
   </url>
   <url>
+    <loc>https://maafw.com/dir_b9e56e475516acd329a4c01995613c53.html</loc>
+  </url>
+  <url>
     <loc>https://maafw.com/dir_4b181761ecfce2f2bb55ba5b96618c4b.html</loc>
   </url>
   <url>
@@ -587,7 +620,13 @@
     <loc>https://maafw.com/functions.html</loc>
   </url>
   <url>
-    <loc>https://maafw.com/functions_func.html</loc>
+    <loc>https://maafw.com/functions.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/functions.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/functions.html</loc>
   </url>
   <url>
     <loc>https://maafw.com/functions_func.html</loc>
@@ -618,6 +657,18 @@
   </url>
   <url>
     <loc>https://maafw.com/functions_func.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/functions_func.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/functions_vars.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/functions_vars.html</loc>
+  </url>
+  <url>
+    <loc>https://maafw.com/functions_vars.html</loc>
   </url>
   <url>
     <loc>https://maafw.com/functions_vars.html</loc>

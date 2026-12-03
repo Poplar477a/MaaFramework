@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['output_0',['output',['../structRecordShell.html#ac93a15b1825d477d7a032fd594fb0b6b',1,'RecordShell']]]
+  ['inactive_0',['inactive',['../structMaaCustomControllerCallbacks.html#a1b40637a2af654c10ce501d968abefc7',1,'MaaCustomControllerCallbacks']]],
+  ['input_5ftext_1',['input_text',['../structMaaCustomControllerCallbacks.html#add383d0ce3995532bfe0db9d008b6f7e',1,'MaaCustomControllerCallbacks']]]
 ];

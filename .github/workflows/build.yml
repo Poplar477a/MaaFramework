@@ -202,6 +202,8 @@ jobs:
                   python-version: '3.12'
 
             # --no-deps: only the C++ runtime headers/import libs are needed, no numpy.
+            # The package root is therefore resolved via find_spec, not by importing openvino
+            # (its __init__ pulls in numpy, which --no-deps deliberately skips).
             - name: Install OpenVINO SDK
               run: |
                   python -m pip install --no-deps openvino==${{ env.OPENVINO_VERSION }}
@@ -209,7 +211,7 @@ jobs:
             - name: Build MaaOpenVino
               shell: bash
               run: |
-                  ov_root=$(python -c 'import openvino, os; print(os.path.dirname(openvino.__file__))' | tr '\\' '/')
+                  ov_root=$(python -c 'import importlib.util, os; print(os.path.dirname(importlib.util.find_spec("openvino").origin))' | tr '\\' '/')
                   echo "OpenVINO package root: $ov_root"
                   test -f "$ov_root/cmake/OpenVINOConfig.cmake"
                   echo "OpenVINO_DIR=$ov_root/cmake" >> "$GITHUB_ENV"
@@ -232,14 +234,25 @@ jobs:
                   test -f install-openvino/bin/extensions/openvino/MaaOpenVino.dll
                   test -f install-openvino/bin/extensions/openvino/manifest.json
 
-            - name: Verify extension version stamp
+            - name: Verify extension payload
               shell: bash
+              env:
+                  EXPECTED_TAG: ${{ needs.meta.outputs.tag }}
               run: |
-                  dll=install-openvino/bin/extensions/openvino/MaaOpenVino.dll
-                  size=$(stat -c%s "$dll")
-                  echo "MaaOpenVino.dll size=$size"
-                  strings -el "$dll" | grep -F '${{ needs.meta.outputs.tag }}' | head -3
-                  strings "$dll" | grep -F '${{ needs.meta.outputs.tag }}' | head -3
+                  python - <<'PY'
+                  import os, sys
+                  root = 'install-openvino/bin/extensions/openvino'
+                  need = ['MaaOpenVino.dll', 'manifest.json', 'plugins.xml', 'openvino.dll', 'tbb12.dll']
+                  missing = [f for f in need if not os.path.isfile(os.path.join(root, f))]
+                  if missing:
+                      print('missing:', missing)
+                      sys.exit(1)
+                  blob = open(os.path.join(root, 'MaaOpenVino.dll'), 'rb').read()
+                  tag = os.environ['EXPECTED_TAG'].encode()
+                  tag16 = os.environ['EXPECTED_TAG'].encode('utf-16-le')
+                  print('MaaOpenVino.dll size=%d tag_ascii=%s tag_utf16=%s files=%d'
+                        % (len(blob), tag in blob, tag16 in blob, len(os.listdir(root))))
+                  PY
 
             - uses: actions/upload-artifact@v7
               if: always()

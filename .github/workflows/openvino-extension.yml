@@ -1,0 +1,129 @@
+name: openvino-extension
+
+# Rebuilds only the optional OpenVINO inference extension and uploads it as the same
+# artifact name that build.yml's openvino-extension job uses (MAA-OpenVino-win-x86_64),
+# so a component can be re-produced without re-running the whole platform matrix.
+# Keep the steps in sync with jobs.openvino-extension in .github/workflows/build.yml.
+on:
+    workflow_dispatch:
+        inputs:
+            source-ref:
+                description: 'Ref whose tree is built (tag / branch / sha)'
+                required: false
+                default: 'v6.0.0-beta.4'
+                type: string
+            maa-hash-version:
+                description: 'MAA_HASH_VERSION stamped into the binaries'
+                required: false
+                default: 'v6.0.0-beta.4'
+                type: string
+            openvino-version:
+                description: 'Pinned OpenVINO package version'
+                required: false
+                default: '2026.1.0'
+                type: string
+            build-config:
+                description: 'CMake configuration'
+                required: false
+                default: 'RelWithDebInfo'
+                type: choice
+                options:
+                    - RelWithDebInfo
+                    - Release
+                    - Debug
+
+permissions:
+    contents: read
+
+concurrency:
+    group: ${{ github.workflow }}-${{ inputs.source-ref }}
+    cancel-in-progress: true
+
+jobs:
+    openvino-extension:
+        runs-on: windows-2025-vs2026
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  ref: ${{ inputs.source-ref }}
+                  submodules: true
+
+            - name: Setup Windows 10 SDK
+              uses: GuillaumeFalourd/setup-windows10-sdk-action@v2.5
+              with:
+                  sdk-version: 26100
+
+            - name: Cache MaaDeps
+              id: cache-maadeps
+              uses: actions/cache@v6
+              with:
+                  path: |
+                      ./source/MaaUtils/MaaDeps
+                  key: maadeps-${{ runner.os }}-x86_64-${{ hashFiles('./tools/maadeps-download.py') }}
+
+            - name: Bootstrap MaaDeps
+              if: steps.cache-maadeps.outputs.cache-hit != 'true'
+              env:
+                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              run: |
+                  python3 tools/maadeps-download.py x64-windows
+
+            - name: Setup Python
+              uses: actions/setup-python@v7
+              with:
+                  python-version: '3.12'
+
+            # --no-deps: only the C++ headers and import libs are needed, not numpy.
+            - name: Install OpenVINO SDK
+              run: |
+                  python -m pip install --no-deps openvino==${{ inputs.openvino-version }}
+
+            - name: Build MaaOpenVino
+              shell: bash
+              run: |
+                  ov_root=$(python -c 'import importlib.util, os; print(os.path.dirname(importlib.util.find_spec("openvino").origin))' | tr '\\' '/')
+                  echo "OpenVINO package root: $ov_root"
+                  test -f "$ov_root/cmake/OpenVINOConfig.cmake"
+
+                  cmake --preset "MSVC 2022" \
+                      -DCMAKE_SYSTEM_VERSION="10.0.26100.0" \
+                      -DMAADEPS_TRIPLET="maa-x64-windows" \
+                      -DMAA_HASH_VERSION='${{ inputs.maa-hash-version }}' \
+                      -DWITH_NODEJS_BINDING=OFF \
+                      -DWITH_QUICKJS_BINDING=OFF \
+                      -DOpenVINO_DIR="$ov_root/cmake"
+
+                  cmake --build build --config ${{ inputs.build-config }} --target MaaOpenVino -j 4
+
+            - name: Install extension
+              shell: bash
+              run: |
+                  cmake --install build --prefix install-openvino --config ${{ inputs.build-config }} --component OpenVINOExtension
+                  ls -R install-openvino
+                  test -f install-openvino/bin/extensions/openvino/MaaOpenVino.dll
+                  test -f install-openvino/bin/extensions/openvino/manifest.json
+
+            - name: Verify extension payload
+              shell: bash
+              env:
+                  EXPECTED_TAG: ${{ inputs.maa-hash-version }}
+              run: |
+                  python - <<'PY'
+                  import os, sys
+                  root = 'install-openvino/bin/extensions/openvino'
+                  need = ['MaaOpenVino.dll', 'manifest.json', 'plugins.xml', 'openvino.dll', 'tbb12.dll']
+                  missing = [f for f in need if not os.path.isfile(os.path.join(root, f))]
+                  if missing:
+                      print('missing:', missing)
+                      sys.exit(1)
+                  blob = open(os.path.join(root, 'MaaOpenVino.dll'), 'rb').read()
+                  tag = os.environ['EXPECTED_TAG'].encode()
+                  tag16 = os.environ['EXPECTED_TAG'].encode('utf-16-le')
+                  print('MaaOpenVino.dll size=%d tag_ascii=%s tag_utf16=%s files=%d'
+                        % (len(blob), tag in blob, tag16 in blob, len(os.listdir(root))))
+                  PY
+
+            - uses: actions/upload-artifact@v7
+              with:
+                  name: MAA-OpenVino-win-x86_64
+                  path: 'install-openvino'
